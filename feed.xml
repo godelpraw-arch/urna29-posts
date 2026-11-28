@@ -4,7 +4,23 @@
   <title>URNA29 · Posts</title>
   <link>https://godelpraw-arch.github.io/urna29-posts/</link>
   <description>Publicaciones de URNA29 para Instagram</description>
-  <lastBuildDate>Sat, 28 Nov 2026 17:14:21 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 19:14:24 +0000</lastBuildDate>
+  <item>
+    <title>El DNI digital vale para votar</title>
+    <link>https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-28-dni-digital-votar/post.jpg</link>
+    <guid isPermaLink="false">2026-11-28-dni-digital-votar</guid>
+    <pubDate>Sat, 28 Nov 2026 19:14:24 +0000</pubDate>
+    <description>**El DNI digital vale para votar el 29N.**
+
+Según Euronews y la nota del Gobierno, se puede usar el DNI digital: hay que abrir la app MiDNI y generar un código QR temporal delante de la mesa; no basta una captura. También valen pasaporte o carné de conducir originales, aunque estén caducados, no fotocopias.
+
+¿Tú qué opinas? Haz el test en urna29.com
+
+Fuentes: Euronews, La Moncloa, ESdiario
+
+#Elecciones29N #DNIdigital #CómoVotar #URNA29</description>
+    <enclosure url="https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-28-dni-digital-votar/post.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Quién atiende tu mesa electoral</title>
     <link>https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-28-mesa-electoral-29n/post.jpg</link>
@@ -148,22 +164,6 @@ Fuentes: elDiario.es, Infobae, El Plural
 
 #PrioridadNacional #Valencia #Elecciones29N #URNA29</description>
     <enclosure url="https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-27-bruselas-prioridad-nacional/post.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>El Supremo veta el voto a nacionalizados</title>
-    <link>https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-27-supremo-ley-nietos/post.jpg</link>
-    <guid isPermaLink="false">2026-11-27-supremo-ley-nietos</guid>
-    <pubDate>Fri, 27 Nov 2026 15:16:05 +0000</pubDate>
-    <description>**El Supremo mantiene sin voto el 29N a los nacionalizados por la ley de nietos.**
-
-Según Estrella Digital y HerQles, el Supremo rechazó el 26 de noviembre el recurso de la Abogacía del Estado: la suspensión alcanza también a los de la lista que constan en el censo de residentes en España (al menos 11.283), salvo quienes acrediten con certificado consular. La Junta Electoral Central se sumó a las objeciones por la dificultad de aplicarlo tan cerca de la votación. Vox, que promovió el pleito, defendió la medida.
-
-¿Tú qué opinas? Haz el test en urna29.com
-
-Fuentes: Estrella Digital, HerQles
-
-#LeyDeNietos #Supremo #Elecciones29N #URNA29</description>
-    <enclosure url="https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-27-supremo-ley-nietos/post.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
