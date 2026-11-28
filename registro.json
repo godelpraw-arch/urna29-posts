@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-11-28-voto-blanco-nulo",
+  "titular": "Voto en blanco o nulo",
+  "fuentes": [
+   "Ministerio del Interior",
+   "Maldita.es"
+  ],
+  "fecha_utc": "2026-11-28T21:14:02+00:00",
+  "enfoque": "institucional"
+ },
+ {
   "id": "2026-11-28-dni-digital-votar",
   "titular": "El DNI digital vale para votar",
   "fuentes": [
