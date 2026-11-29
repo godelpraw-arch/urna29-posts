@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-11-29-escrutinio-pp-lidera",
+  "titular": "El PP lidera el escrutinio",
+  "fuentes": [
+   "Ministerio del Interior",
+   "El Faro de La Palma",
+   "Diario de Alicante"
+  ],
+  "fecha_utc": "2026-11-29T21:14:16+00:00",
+  "enfoque": "institucional"
+ },
+ {
   "id": "2026-11-29-cierran-colegios-29n",
   "titular": "Cierran los colegios del 29N",
   "fuentes": [
