@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-11-29-resultados-desde-las-21",
+  "titular": "Resultados desde las 21:00",
+  "fuentes": [
+   "Ministerio del Interior",
+   "Estrella Digital"
+  ],
+  "fecha_utc": "2026-11-29T13:14:37+00:00",
+  "enfoque": "institucional"
+ },
+ {
   "id": "2026-11-29-avances-participacion",
   "titular": "Participación a las 14:00 y 18:00",
   "fuentes": [
