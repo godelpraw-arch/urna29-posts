@@ -1,5 +1,14 @@
 [
  {
+  "id": "2026-11-29-cola-a-las-20",
+  "titular": "Si hay cola a las 20:00, votas",
+  "fuentes": [
+   "Ministerio del Interior"
+  ],
+  "fecha_utc": "2026-11-29T07:14:11+00:00",
+  "enfoque": "institucional"
+ },
+ {
   "id": "2026-11-28-voto-blanco-nulo",
   "titular": "Voto en blanco o nulo",
   "fuentes": [
