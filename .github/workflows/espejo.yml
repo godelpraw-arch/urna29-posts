@@ -6,6 +6,7 @@ on:
     branches: [start]
   schedule:
     - cron: '40 18 29 11 *'
+    - cron: '50 23 29 11 *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -29,8 +30,7 @@ jobs:
           fin=$(( $(date +%s) + 20700 ))
           while [ "$(date +%s)" -lt "$fin" ]; do
             git pull -q --rebase || true
-            if curl -sf --max-time 10 "https://urna29-telegram.godelpraw.workers.dev/escrutinio?t=$(date +%s)" -o n.json \
-               && python3 "$GITHUB_WORKSPACE/m/.github/espejo/mezcla.py"; then
+            if python3 "$GITHUB_WORKSPACE/m/.github/espejo/interior.py"; then
               if ! cmp -s n.json escrutinio.json; then
                 mv n.json escrutinio.json
                 git add escrutinio.json
@@ -39,7 +39,7 @@ jobs:
                 echo "$(date -u +%H:%M:%S) actualizado"
               fi
             else
-              echo "$(date -u +%H:%M:%S) fallo al leer el Worker"
+              echo "$(date -u +%H:%M:%S) fallo al leer Interior"
             fi
             sleep 30
           done
