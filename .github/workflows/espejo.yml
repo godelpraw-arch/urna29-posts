@@ -1,0 +1,43 @@
+name: espejo-escrutinio
+# Copia el escrutinio del Worker (Cloudflare) a la rama "live" cada 30 s,
+# para que la web espejo de GitHub Pages funcione aunque Cloudflare esté bloqueado en España.
+on:
+  push:
+    branches: [start]
+  schedule:
+    - cron: '40 18 29 11 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: espejo
+  cancel-in-progress: true
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Bucle de copia
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git clone -q --depth 1 --branch live "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}" l
+          cd l
+          git config user.name "urna29-espejo"
+          git config user.email "espejo@urna29.com"
+          fin=$(( $(date +%s) + 20700 ))
+          while [ "$(date +%s)" -lt "$fin" ]; do
+            if curl -sf --max-time 10 "https://urna29-telegram.godelpraw.workers.dev/escrutinio?t=$(date +%s)" -o n.json \
+               && python3 -c "import json,sys; d=json.load(open('n.json')); sys.exit(0 if isinstance(d,dict) else 1)"; then
+              if ! cmp -s n.json escrutinio.json; then
+                mv n.json escrutinio.json
+                git add escrutinio.json
+                git commit -qm "escrutinio $(date -u +%H:%M:%S)"
+                git push -q || { git pull -q --rebase && git push -q; } || true
+                echo "$(date -u +%H:%M:%S) actualizado"
+              fi
+            else
+              echo "$(date -u +%H:%M:%S) fallo al leer el Worker"
+            fi
+            sleep 30
+          done
