@@ -1,0 +1,15 @@
+name: prueba-interior
+on:
+  push:
+    branches: [prueba]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir t && cd t
+          curl -s -o /dev/null -w "%{http_code} %{size_download}\n" -A "Mozilla/5.0" "https://resultados.29neleccionesgenerales.es/backend-difu/scope/data/getScopeData/00000000000000000000000b/1/2/0/1/30" || true
+          python3 ../.github/espejo/interior.py
+          head -c 600 n.json
