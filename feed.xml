@@ -4,7 +4,23 @@
   <title>URNA29 · Posts</title>
   <link>https://godelpraw-arch.github.io/urna29-posts/</link>
   <description>Publicaciones de URNA29 para Instagram</description>
-  <lastBuildDate>Sun, 29 Nov 2026 21:14:16 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 07:14:30 +0000</lastBuildDate>
+  <item>
+    <title>El PP gana con 134 escaños</title>
+    <link>https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-30-pp-gana-29n/post.jpg</link>
+    <guid isPermaLink="false">2026-11-30-pp-gana-29n</guid>
+    <pubDate>Mon, 30 Nov 2026 07:14:30 +0000</pubDate>
+    <description>**El PP gana las elecciones del 29N con 134 escaños.**
+
+Según el escrutinio provisional del Ministerio del Interior, con el 99,99% escrutado, el PP suma 134 diputados, el PSOE 116 y Vox 52; la participación fue del 79,52%. La mayoría absoluta está en 176 de los 350 escaños.
+
+¿Tú qué opinas? Haz el test en urna29.com
+
+Fuentes: El Español, ElectoralLab (datos de Interior)
+
+#Elecciones29N #PP #PSOE #Vox #URNA29</description>
+    <enclosure url="https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-30-pp-gana-29n/post.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>El PP lidera el escrutinio</title>
     <link>https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-29-escrutinio-pp-lidera/post.jpg</link>
@@ -148,22 +164,6 @@ Fuentes: Ministerio del Interior (La Moncloa), Maldita.es
 
 #29N #EleccionesGenerales #Votar #URNA29</description>
     <enclosure url="https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-28-voto-blanco-nulo/post.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>El DNI digital vale para votar</title>
-    <link>https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-28-dni-digital-votar/post.jpg</link>
-    <guid isPermaLink="false">2026-11-28-dni-digital-votar</guid>
-    <pubDate>Sat, 28 Nov 2026 19:14:24 +0000</pubDate>
-    <description>**El DNI digital vale para votar el 29N.**
-
-Según Euronews y la nota del Gobierno, se puede usar el DNI digital: hay que abrir la app MiDNI y generar un código QR temporal delante de la mesa; no basta una captura. También valen pasaporte o carné de conducir originales, aunque estén caducados, no fotocopias.
-
-¿Tú qué opinas? Haz el test en urna29.com
-
-Fuentes: Euronews, La Moncloa, ESdiario
-
-#Elecciones29N #DNIdigital #CómoVotar #URNA29</description>
-    <enclosure url="https://godelpraw-arch.github.io/urna29-posts/posts/2026-11-28-dni-digital-votar/post.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
