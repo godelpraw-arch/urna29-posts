@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-01-cese-gobierno-boe",
+  "titular": "Sánchez y su Gobierno, cesados",
+  "fuentes": [
+   "BOE",
+   "The Objective",
+   "Press Digital"
+  ],
+  "fecha_utc": "2026-12-01T07:14:26+00:00",
+  "enfoque": "institucional"
+ },
+ {
   "id": "2026-11-30-psoe-gestora",
   "titular": "El PSOE tendrá una gestora",
   "fuentes": [
