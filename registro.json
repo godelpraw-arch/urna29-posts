@@ -1,5 +1,15 @@
 [
  {
+  "id": "2026-12-02-psoe-divide-congreso",
+  "titular": "El PSOE se divide por el congreso",
+  "fuentes": [
+   "Público",
+   "Demócrata"
+  ],
+  "fecha_utc": "2026-12-02T13:14:29+00:00",
+  "enfoque": "critica"
+ },
+ {
   "id": "2026-12-02-defensa-400-millones-funciones",
   "titular": "Defensa: 400 millones en funciones",
   "fuentes": [
