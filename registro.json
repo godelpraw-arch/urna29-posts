@@ -1,5 +1,16 @@
 [
  {
+  "id": "2026-12-09-decreto-iva-rtve",
+  "titular": "Decreto para el IVA de RTVE",
+  "fuentes": [
+   "El Español",
+   "The Objective",
+   "El Folio"
+  ],
+  "fecha_utc": "2026-12-09T11:14:20+00:00",
+  "enfoque": "critica"
+ },
+ {
   "id": "2026-12-09-gestora-psoe-arranca",
   "titular": "La gestora del PSOE arranca",
   "fuentes": [
